@@ -1,1 +1,0 @@
-WarGameProjectに関する仕様その他をwikiにまとめる
